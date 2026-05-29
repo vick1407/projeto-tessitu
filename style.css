@@ -432,27 +432,60 @@ h5{
     padding:70px 0;
   }
 
-.custom-navbar{
+ .custom-navbar{
   padding:15px 0;
-
-  background:rgba(30,27,24,.92);
-  backdrop-filter:blur(10px);
+  background:transparent;
 
   transition:
   background .3s ease,
-  padding .3s ease,
-  box-shadow .3s ease;
+  backdrop-filter .3s ease;
 }
 
-  .mobile-menu-wrapper{
-  
-    margin-top:15px;
-    padding:20px;
-    backdrop-filter: blur(10px);
-    border-radius:12px;
+ .mobile-menu-wrapper{
 
-    text-align:center;
-  }
+  margin-top:15px;
+  padding:20px;
+
+  background:rgba(15,15,15,.45);
+
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+
+  border:1px solid rgba(255,255,255,.08);
+
+  border-radius:18px;
+
+  box-shadow:0 10px 30px rgba(0,0,0,.18);
+
+  text-align:center;
+}
+.navbar-scroll{
+
+  background:rgba(15,15,15,.45) !important;
+
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+}
+.mobile-menu-wrapper::before{
+  content:'';
+
+  position:absolute;
+  inset:0;
+
+  border-radius:18px;
+
+  background:linear-gradient(
+    to bottom,
+    rgba(255,255,255,.06),
+    rgba(255,255,255,.01)
+  );
+
+  pointer-events:none;
+}
+.mobile-menu-wrapper{
+  position:relative;
+  overflow:hidden;
+}
 
   .navbar-collapse{
     width:100%;
@@ -703,4 +736,5 @@ h5{
   .carousel-control-next{
     display:none;
   }
+
 }
