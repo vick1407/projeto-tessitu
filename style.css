@@ -1,0 +1,611 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#f8f5f1;
+  color:#2b2b2b;
+}
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+.container,
+.container-fluid{
+  max-width:100%;
+}
+
+.row{
+  --bs-gutter-x:1.5rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5{
+  font-family:'Cormorant Garamond',serif;
+}
+
+.section-padding{
+  padding:110px 0;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.custom-navbar{
+  padding:20px 0;
+
+  transition:
+  background .3s ease,
+  padding .3s ease,
+  box-shadow .3s ease;
+}
+
+.navbar-scroll{
+  background:rgba(30,27,24,.92);
+  backdrop-filter:blur(10px);
+
+  padding:15px 0;
+
+  box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  margin-left:20px;
+}
+
+.logo img{
+  height:42px;
+  width:auto;
+  object-fit:contain;
+}
+
+.nav-link{
+  color:#fff !important;
+  margin:0 12px;
+
+  transition:opacity .3s ease;
+}
+
+.nav-link:hover{
+  opacity:.7;
+}
+
+.nav-btn{
+  border-radius:0;
+  padding:12px 24px;
+}
+
+.btn-right{
+  margin-right:20px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+  height:100vh;
+
+  background-image:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=2000&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+
+  position:relative;
+
+  display:flex;
+  align-items:center;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+
+  background:rgba(0,0,0,.45);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+
+  color:#fff;
+  width:100%;
+}
+
+.hero-subtitle{
+  letter-spacing:4px;
+  margin-bottom:20px;
+  font-size:.85rem;
+}
+
+.hero h1{
+  font-size:5rem;
+  line-height:1;
+
+  margin-bottom:30px;
+}
+
+.hero-text{
+  max-width:520px;
+
+  font-size:1.1rem;
+  line-height:1.8;
+
+  margin-bottom:40px;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:15px;
+}
+
+.btn-custom,
+.btn-custom-outline{
+  border-radius:0;
+  padding:14px 28px;
+}
+
+/* =========================
+   TITLES
+========================= */
+
+.section-subtitle{
+  font-size:.8rem;
+  letter-spacing:4px;
+
+  color:#8b6b4d;
+
+  margin-bottom:20px;
+}
+
+.about h2,
+.projects h2,
+.contact h2{
+  font-size:3rem;
+  line-height:1.1;
+
+  margin-bottom:25px;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-image{
+  border-radius:6px;
+}
+
+.about p{
+  line-height:1.9;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+.project-card{
+  background:#fff;
+  overflow:hidden;
+
+  transition:
+  transform .4s ease,
+  box-shadow .4s ease;
+}
+
+.project-card:hover{
+  transform:translateY(-10px);
+
+  box-shadow:0 15px 30px rgba(0,0,0,.08);
+}
+
+.project-card img{
+  width:100%;
+  height:320px;
+
+  object-fit:cover;
+}
+
+.project-info{
+  padding:20px;
+}
+
+.project-info h5{
+  font-size:1.7rem;
+  margin-bottom:5px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-btn{
+  margin-top:30px;
+
+  border-radius:0;
+  padding:14px 28px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+  background:#eee7e0;
+  padding:30px 0;
+
+  text-align:center;
+}
+
+/* =========================
+   AOS FIX
+========================= */
+
+[data-aos]{
+  overflow:hidden;
+}
+
+/* =========================
+   MENU MOBILE
+========================= */
+
+.navbar-toggler{
+  border:none;
+  padding:0;
+
+  box-shadow:none !important;
+}
+
+.navbar-toggler:focus{
+  box-shadow:none;
+}
+
+.navbar-toggler-icon{
+  background-image:none !important;
+
+  width:30px;
+  height:22px;
+
+  position:relative;
+}
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after,
+.middle-line{
+  content:'';
+
+  position:absolute;
+  left:0;
+
+  width:100%;
+  height:2px;
+
+  background:#fff;
+
+  transition:
+  transform .3s ease,
+  opacity .3s ease,
+  top .3s ease,
+  bottom .3s ease;
+}
+
+.navbar-toggler-icon::before{
+  top:3px;
+}
+
+.middle-line{
+  top:50%;
+  transform:translateY(-50%);
+}
+
+.navbar-toggler-icon::after{
+  bottom:3px;
+}
+
+.navbar-toggler.active .navbar-toggler-icon::before{
+  top:10px;
+  transform:rotate(45deg);
+}
+
+.navbar-toggler.active .navbar-toggler-icon::after{
+  bottom:10px;
+  transform:rotate(-45deg);
+}
+
+.navbar-toggler.active .middle-line{
+  opacity:0;
+}
+
+/* =========================
+   FLOAT SOCIAL
+========================= */
+
+.whatsapp-float,
+.instagram-float{
+  position:fixed;
+
+  width:60px;
+  height:60px;
+
+  border-radius:50%;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+  z-index:999;
+
+  transition:
+  transform .3s ease,
+  box-shadow .3s ease;
+}
+
+.whatsapp-float:hover,
+.instagram-float:hover{
+  transform:translateY(-5px) scale(1.05);
+
+  box-shadow:0 15px 30px rgba(0,0,0,.25);
+}
+
+.whatsapp-float{
+  right:25px;
+  bottom:25px;
+
+  background:#25d366;
+}
+
+.instagram-float{
+  right:25px;
+  bottom:95px;
+
+  background:linear-gradient(
+    45deg,
+    #f09433,
+    #e6683c,
+    #dc2743,
+    #cc2366,
+    #bc1888
+  );
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:991px){
+
+  .section-padding{
+    padding:90px 0;
+  }
+
+  .hero{
+    height:auto;
+    padding:180px 0 120px;
+  }
+
+  .hero h1{
+    font-size:4rem;
+  }
+
+  .nav-btn{
+    display:none;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+   
+    .img-fluid{
+        width: 50vh;
+         display: block;
+        margin: 0 auto;
+    }
+
+  body{
+    font-size:15px;
+  }
+
+  .section-padding{
+    padding:70px 0;
+  }
+
+  .custom-navbar{
+    padding:15px 0;
+   background: rgba(0, 0, 0, 0.826); 
+  }
+
+  .mobile-menu-wrapper{
+  
+    margin-top:15px;
+    padding:20px;
+    backdrop-filter: blur(10px);
+    border-radius:12px;
+
+    text-align:center;
+  }
+
+  .navbar-collapse{
+    width:100%;
+  }
+
+  .nav-link{
+    margin:12px 0;
+    font-size:1rem;
+  }
+
+  .logo{
+    margin-left:10px;
+  }
+
+  .logo img{
+    height:25px;
+  }
+
+  /* HERO */
+
+  .hero{
+    min-height:90vh;
+
+    padding:130px 0 90px;
+  }
+
+  .hero h1{
+    font-size:2.7rem;
+    line-height:1.05;
+  }
+
+  .hero-text{
+    font-size:1rem;
+    line-height:1.7;
+  }
+
+  .hero-buttons{
+    flex-direction:column;
+    width:100%;
+  }
+
+  .btn-custom,
+  .btn-custom-outline{
+    width:100%;
+    text-align:center;
+  }
+
+  /* TITLES */
+
+  .about h2,
+  .projects h2,
+  .contact h2{
+    font-size:2.3rem;
+  }
+
+  /* PROJECTS */
+
+  .project-card{
+    border-radius:10px;
+  }
+
+  .project-card img{
+    height:240px;
+  }
+
+  /* CONTACT */
+
+  .contact-btn{
+    width:100%;
+  }
+
+  /* ESCONDE FLOAT FIXO */
+
+  body > .whatsapp-float,
+  body > .instagram-float{
+    display:none;
+  }
+
+  /* SOCIAL FOOTER */
+
+  .mobile-social{
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    gap:18px;
+
+    margin-top:25px;
+  }
+
+  .mobile-social a{
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-decoration:none;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+  }
+
+  .mobile-social .whatsapp-float{
+    position:relative;
+
+    right:auto;
+    bottom:auto;
+
+    background:#25d366;
+  }
+
+  .mobile-social .instagram-float{
+    position:relative;
+
+    right:auto;
+    bottom:auto;
+
+    background:linear-gradient(
+      45deg,
+      #f09433,
+      #e6683c,
+      #dc2743,
+      #cc2366,
+      #bc1888
+    );
+  }
+
+  .mobile-social svg{
+    width:24px;
+    height:24px;
+
+    fill:#fff;
+  }
+
+}
+
+/* =========================
+   DESKTOP AJUSTES
+========================= */
+
+@media(min-width:992px){
+
+  .container.hero-content{
+    margin-left:50px;
+  }
+
+  .container{
+    margin-top:15px;
+  }
+
+  .navbar{
+    font-size:18px;
+  }
+
+}
+
+.section-projects{
+  padding:0;
+}

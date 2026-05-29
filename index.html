@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tessitu Arquitetura</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- =========================
+       NAVBAR
+  ========================== -->
+
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark custom-navbar">
+
+    <div class="container">
+
+      <!-- LOGO -->
+
+      <a class="navbar-brand logo" href="#inicio">
+        <img src="imagens/logo.png" alt="">
+      </a>
+
+      <!-- BOTÃO MOBILE -->
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu"
+        aria-controls="menu"
+        aria-expanded="false"
+        aria-label="Abrir menu"
+      >
+
+        <span class="navbar-toggler-icon">
+          <span class="middle-line"></span>
+        </span>
+
+      </button>
+
+      <!-- MENU -->
+
+      <div class="collapse navbar-collapse" id="menu">
+
+        <div class="mobile-menu-wrapper d-lg-flex align-items-lg-center w-100">
+
+          <ul class="navbar-nav mx-auto">
+
+            <li class="nav-item">
+              <a class="nav-link" href="#inicio">
+                Início
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#sobre">
+                Sobre
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#projetos">
+                Projetos
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#contato">
+                Contato
+              </a>
+            </li>
+
+          </ul>
+
+          <a href="#contato" class="btn btn-light nav-btn btn-right">
+            Solicitar orçamento
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- =========================
+       HERO
+  ========================== -->
+
+  <section class="hero" id="inicio">
+
+    <div class="overlay"></div>
+
+    <div class="container hero-content">
+
+      <p
+        class="hero-subtitle"
+        data-aos="fade-up"
+      >
+        ARQUITETURA CONTEMPORÂNEA
+      </p>
+
+      <h1
+        data-aos="fade-up"
+        data-aos-delay="100"
+      >
+        Arquitetura que<br>
+        transforma espaços<br>
+        em experiências.
+      </h1>
+
+      <p
+        class="hero-text"
+        data-aos="fade-up"
+        data-aos-delay="200"
+      >
+        Projetos sofisticados, funcionais e pensados para o seu estilo de vida.
+      </p>
+
+      <div
+        class="hero-buttons"
+        data-aos="fade-up"
+        data-aos-delay="300"
+      >
+
+        <a href="#contato" class="btn btn-light btn-custom">
+          Solicitar orçamento
+        </a>
+
+        <a href="#projetos" class="btn btn-outline-light btn-custom-outline">
+          Ver projetos
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       SOBRE
+  ========================== -->
+
+  <section class="about section-padding section-sobre" id="sobre">
+
+    <div class="container">
+
+      <div class="row align-items-center g-5">
+
+        <div
+          class="col-lg-5"
+          data-aos="fade-up"
+        >
+
+          <img
+            src="imagens/arquiteta1.png"
+            class="img-fluid about-image"
+            alt="Arquiteta"
+          >
+
+        </div>
+
+        <div
+          class="col-lg-7"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+
+          <p class="section-subtitle">
+            SOBRE
+          </p>
+
+          <h2>
+            Design sofisticado,<br>
+            funcionalidade e personalidade.
+          </h2>
+
+          <p>
+            Me chamo <b>Stéfani Silveira</b> e sou Arquiteta.
+
+                A multidisciplinaridade sempre foi parte do meu caminho,
+                mas com o tempo me aprofundei na área da iluminação. <br> <br>
+
+                Acredito que a luz é o véu que destaca o que realmente
+                importa na construção.
+
+                Por isso, o cuidado com formas, cores, materiais e técnica
+                é fundamental. Cada detalhe influencia no modo como o
+                espaço total é percebido. 
+
+               <b> O bem-estar do usuário sempre foi a minha principal
+                preocupação. </b> <br> <br>
+
+                A luz, a ventilação, a vegetação que compõe as paisagens
+                e o teu estilo próprio influenciam diretamente em como
+                você se sente no dia a dia.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       PROJETOS
+  ========================== -->
+
+  <section class="projects section-padding section-projects" id="projetos">
+
+    <div class="container">
+
+      <div class="section-header">
+
+        <p class="section-subtitle">
+          PROJETOS
+        </p>
+
+        <h2>
+          Conheça alguns projetos
+        </h2>
+
+      </div>
+
+      <div class="row g-4 mt-4">
+
+        <!-- CARD 1 -->
+
+        <div
+          class="col-lg-4"
+          data-aos="fade-up"
+        >
+
+          <div class="project-card">
+
+            <img
+              src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop"
+              alt="Projeto residencial"
+            >
+
+            <div class="project-info">
+
+              <h5>
+                Casa Essenza
+              </h5>
+
+              <p>
+                Residencial
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div
+          class="col-lg-4"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+
+          <div class="project-card">
+
+            <img
+              src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200&auto=format&fit=crop"
+              alt="Projeto de interiores"
+            >
+
+            <div class="project-info">
+
+              <h5>
+                Apartamento Nórdico
+              </h5>
+
+              <p>
+                Interiores
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div
+          class="col-lg-4"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+
+          <div class="project-card">
+
+            <img
+              src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop"
+              alt="Projeto moderno"
+            >
+
+            <div class="project-info">
+
+              <h5>
+                Casa Horizonte
+              </h5>
+
+              <p>
+                Residencial
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       CONTATO
+  ========================== -->
+
+  <section class="contact section-padding" id="contato">
+
+    <div class="container text-center">
+
+      <p class="section-subtitle">
+        CONTATO
+      </p>
+
+      <h2>
+        Vamos transformar seu espaço?
+      </h2>
+
+      <a href= "https://wa.me/555191962712?text=Olá!%20Conheci%20a%20Tessitu%20Arquitetura%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20sobre%20projetos%20e%20orçamentos." class="btn btn-dark contact-btn">
+        Falar no WhatsApp
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+  <div class="container text-center">
+
+    <p>
+      © 2026 Tessitu Arquitetura
+    </p>
+
+    <!-- SOCIAL MOBILE -->
+
+    <div class="mobile-social">
+
+      <!-- INSTAGRAM -->
+
+      <a
+        href="https://instagram.com/tessituarq"
+        class="instagram-float"
+        target="_blank"
+      >
+
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="26"
+          height="26"
+          fill="white"
+          viewBox="0 0 16 16"
+        >
+    <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.087 3.269.222 2.76.42a3.94 3.94 0 0 0-1.417.923A3.94 3.94 0 0 0 .42 2.76c-.198.509-.333 1.09-.372 1.943C.01 5.556 0 5.829 0 8c0 2.171.01 2.444.048 3.297.039.853.174 1.434.372 1.943.205.527.478.974.923 1.417.443.445.89.718 1.417.923.509.198 1.09.333 1.943.372C5.556 15.99 5.829 16 8 16c2.171 0 2.444-.01 3.297-.048.853-.039 1.434-.174 1.943-.372a3.94 3.94 0 0 0 1.417-.923 3.94 3.94 0 0 0 .923-1.417c.198-.509.333-1.09.372-1.943C15.99 10.444 16 10.171 16 8c0-2.171-.01-2.444-.048-3.297-.039-.853-.174-1.434-.372-1.943a3.94 3.94 0 0 0-.923-1.417A3.94 3.94 0 0 0 13.24.42c-.509-.198-1.09-.333-1.943-.372C10.444.01 10.171 0 8 0zm0 1.441c2.136 0 2.389.008 3.232.046.78.036 1.204.166 1.486.276.374.145.641.319.922.6.281.281.455.548.6.922.11.282.24.706.276 1.486.038.843.046 1.096.046 3.232s-.008 2.389-.046 3.232c-.036.78-.166 1.204-.276 1.486a2.5 2.5 0 0 1-.6.922 2.5 2.5 0 0 1-.922.6c-.282.11-.706.24-1.486.276-.843.038-1.096.046-3.232.046s-2.389-.008-3.232-.046c-.78-.036-1.204-.166-1.486-.276a2.5 2.5 0 0 1-.922-.6 2.5 2.5 0 0 1-.6-.922c-.11-.282-.24-.706-.276-1.486C1.449 10.389 1.441 10.136 1.441 8s.008-2.389.046-3.232c.036-.78.166-1.204.276-1.486.145-.374.319-.641.6-.922.281-.281.548-.455.922-.6.282-.11.706-.24 1.486-.276C5.611 1.449 5.864 1.441 8 1.441zm0 2.453A4.106 4.106 0 1 0 8 12.106 4.106 4.106 0 0 0 8 3.894zm0 6.77A2.664 2.664 0 1 1 8 5.336a2.664 2.664 0 0 1 0 5.328zm4.27-7.845a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92z"/>
+        </svg>
+
+      </a>
+
+      <!-- WHATS -->
+
+      <a
+        href="https://wa.me/555191962712"
+        class="whatsapp-float"
+        target="_blank"
+      >
+
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="26"
+          height="26"
+          fill="white"
+          viewBox="0 0 16 16"
+        >
+      <path d="M13.601 2.326A7.854 7.854 0 0 0 8.002 0C3.58 0 0 3.582 0 8c0 1.409.368 2.785 1.066 4L0 16l4.104-1.05A7.945 7.945 0 0 0 8.002 16C12.42 16 16 12.418 16 8a7.948 7.948 0 0 0-2.399-5.674zM8.002 14.5a6.47 6.47 0 0 1-3.293-.902l-.236-.14-2.435.622.65-2.372-.154-.244A6.466 6.466 0 0 1 1.5 8c0-3.584 2.918-6.5 6.502-6.5A6.46 6.46 0 0 1 14.5 8c0 3.584-2.914 6.5-6.498 6.5zm3.65-4.85c-.2-.1-1.18-.582-1.364-.648-.183-.067-.317-.1-.45.1-.133.2-.517.648-.633.782-.117.133-.233.15-.433.05-.2-.1-.845-.311-1.61-.99-.596-.532-.998-1.188-1.115-1.388-.116-.2-.012-.308.088-.408.09-.089.2-.233.3-.35.1-.116.133-.2.2-.333.067-.133.034-.25-.017-.35-.05-.1-.45-1.083-.616-1.483-.162-.39-.327-.337-.45-.343l-.383-.007c-.133 0-.35.05-.533.25s-.7.683-.7 1.666c0 .983.716 1.933.816 2.066.1.133 1.41 2.154 3.418 3.02.478.206.85.329 1.14.421.479.152.915.13 1.26.079.384-.057 1.18-.482 1.347-.949.166-.466.166-.866.116-.949-.05-.083-.183-.133-.383-.233z"/>
+        </svg>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</footer>
+
+  <!-- =========================
+       WHATSAPP FLOAT
+  ========================== -->
+
+  <a
+href="https://wa.me/555191962712?text=Olá!%20Conheci%20a%20Tessitu%20Arquitetura%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20sobre%20projetos%20e%20orçamentos."
+    class="whatsapp-float"
+    target="_blank"
+    aria-label="WhatsApp"
+  >
+
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="28"
+      height="28"
+      fill="white"
+      viewBox="0 0 16 16"
+    >
+      <path d="M13.601 2.326A7.854 7.854 0 0 0 8.002 0C3.58 0 0 3.582 0 8c0 1.409.368 2.785 1.066 4L0 16l4.104-1.05A7.945 7.945 0 0 0 8.002 16C12.42 16 16 12.418 16 8a7.948 7.948 0 0 0-2.399-5.674zM8.002 14.5a6.47 6.47 0 0 1-3.293-.902l-.236-.14-2.435.622.65-2.372-.154-.244A6.466 6.466 0 0 1 1.5 8c0-3.584 2.918-6.5 6.502-6.5A6.46 6.46 0 0 1 14.5 8c0 3.584-2.914 6.5-6.498 6.5zm3.65-4.85c-.2-.1-1.18-.582-1.364-.648-.183-.067-.317-.1-.45.1-.133.2-.517.648-.633.782-.117.133-.233.15-.433.05-.2-.1-.845-.311-1.61-.99-.596-.532-.998-1.188-1.115-1.388-.116-.2-.012-.308.088-.408.09-.089.2-.233.3-.35.1-.116.133-.2.2-.333.067-.133.034-.25-.017-.35-.05-.1-.45-1.083-.616-1.483-.162-.39-.327-.337-.45-.343l-.383-.007c-.133 0-.35.05-.533.25s-.7.683-.7 1.666c0 .983.716 1.933.816 2.066.1.133 1.41 2.154 3.418 3.02.478.206.85.329 1.14.421.479.152.915.13 1.26.079.384-.057 1.18-.482 1.347-.949.166-.466.166-.866.116-.949-.05-.083-.183-.133-.383-.233z"/>
+    </svg>
+
+  </a>
+
+  <!-- INSTAGRAM FLOAT -->
+
+<a
+  href="https:/Instagram.com/tessituarq"
+  class="instagram-float"
+  target="_blank"
+  aria-label="Instagram"
+>
+
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="26"
+    height="26"
+    fill="white"
+    viewBox="0 0 16 16"
+  >
+    <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.087 3.269.222 2.76.42a3.94 3.94 0 0 0-1.417.923A3.94 3.94 0 0 0 .42 2.76c-.198.509-.333 1.09-.372 1.943C.01 5.556 0 5.829 0 8c0 2.171.01 2.444.048 3.297.039.853.174 1.434.372 1.943.205.527.478.974.923 1.417.443.445.89.718 1.417.923.509.198 1.09.333 1.943.372C5.556 15.99 5.829 16 8 16c2.171 0 2.444-.01 3.297-.048.853-.039 1.434-.174 1.943-.372a3.94 3.94 0 0 0 1.417-.923 3.94 3.94 0 0 0 .923-1.417c.198-.509.333-1.09.372-1.943C15.99 10.444 16 10.171 16 8c0-2.171-.01-2.444-.048-3.297-.039-.853-.174-1.434-.372-1.943a3.94 3.94 0 0 0-.923-1.417A3.94 3.94 0 0 0 13.24.42c-.509-.198-1.09-.333-1.943-.372C10.444.01 10.171 0 8 0zm0 1.441c2.136 0 2.389.008 3.232.046.78.036 1.204.166 1.486.276.374.145.641.319.922.6.281.281.455.548.6.922.11.282.24.706.276 1.486.038.843.046 1.096.046 3.232s-.008 2.389-.046 3.232c-.036.78-.166 1.204-.276 1.486a2.5 2.5 0 0 1-.6.922 2.5 2.5 0 0 1-.922.6c-.282.11-.706.24-1.486.276-.843.038-1.096.046-3.232.046s-2.389-.008-3.232-.046c-.78-.036-1.204-.166-1.486-.276a2.5 2.5 0 0 1-.922-.6 2.5 2.5 0 0 1-.6-.922c-.11-.282-.24-.706-.276-1.486C1.449 10.389 1.441 10.136 1.441 8s.008-2.389.046-3.232c.036-.78.166-1.204.276-1.486.145-.374.319-.641.6-.922.281-.281.548-.455.922-.6.282-.11.706-.24 1.486-.276C5.611 1.449 5.864 1.441 8 1.441zm0 2.453A4.106 4.106 0 1 0 8 12.106 4.106 4.106 0 0 0 8 3.894zm0 6.77A2.664 2.664 0 1 1 8 5.336a2.664 2.664 0 0 1 0 5.328zm4.27-7.845a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92z"/>
+  </svg>
+
+</a>
+
+  <!-- Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
