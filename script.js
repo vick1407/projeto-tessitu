@@ -104,3 +104,21 @@ navLinks.forEach(link => {
   });
 
 });
+
+/* =========================
+   PROJECTS CAROUSEL
+========================= */
+
+const carousel = document.querySelector('#projectsCarousel');
+
+new bootstrap.Carousel(carousel, {
+
+  interval: 3500,
+
+  ride: 'carousel',
+
+  pause: false,
+
+  touch: true
+
+});
