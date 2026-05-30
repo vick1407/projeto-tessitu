@@ -57,14 +57,7 @@ h5{
   box-shadow .3s ease;
 }
 
-.navbar-scroll{
-  background:rgba(30,27,24,.92);
-  backdrop-filter:blur(10px);
 
-  padding:15px 0;
-
-  box-shadow:0 5px 20px rgba(0,0,0,.15);
-}
 
 .logo{
   display:flex;
@@ -434,14 +427,15 @@ h5{
 
   .custom-navbar{
     padding:15px 0;
-   background: rgba(0, 0, 0, 0.826); 
+   background: rgba(0, 0, 0, 0.904); 
   }
+
 
   .mobile-menu-wrapper{
   
     margin-top:15px;
     padding:20px;
-    backdrop-filter: blur(10px);
+
     border-radius:12px;
 
     text-align:center;
@@ -591,6 +585,15 @@ h5{
 ========================= */
 
 @media(min-width:992px){
+
+  .navbar-scroll{
+  background:rgba(30,27,24,.92);
+  backdrop-filter:blur(10px);
+
+  padding:15px 0;
+
+  box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
 
   .container.hero-content{
     margin-left:50px;
